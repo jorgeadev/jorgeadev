@@ -15,15 +15,15 @@
 <!-- CURRENTLY_WORKING_ON:START -->
 **[sharpen-studio](https://github.com/jorgeadev/sharpen-studio)**  
 > Offline AI image upscaler for Windows. Real-ESRGAN on your own GPU, no cloud, no telemetry. Fork of Upscayl.  
-> `TypeScript` &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; 🕒 Dec 06, 2026
+> `TypeScript` &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; 🕒 Dec 07, 2026
 <!-- CURRENTLY_WORKING_ON:END -->
 
 ## 📦 Last Project
 
 <!-- LAST_PROJECT:START -->
-**[vistrel-player](https://github.com/jorgeadev/vistrel-player)**  
-> Fast, private video player for Windows 10 and 11. Built with WinUI 3 and LibVLC: plays almost any format, with local AI subtitles (Whisper) coming soon. No telemetry. GPL-3.0.  
-> `C#` &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; 🕒 Dec 06, 2026
+**[cutout-studio](https://github.com/jorgeadev/cutout-studio)**  
+> Privacy-first, on-device AI background remover for batch images with model selection, edge refinement, custom backgrounds, and flexible exports.  
+> `TypeScript` &nbsp;·&nbsp; ⭐ 17 &nbsp;·&nbsp; 🕒 Dec 07, 2026
 <!-- LAST_PROJECT:END -->
 
 ## Tech Stack
