@@ -23,7 +23,7 @@
 <!-- LAST_PROJECT:START -->
 **[cutout-studio](https://github.com/jorgeadev/cutout-studio)**  
 > Privacy-first, on-device AI background remover for batch images with model selection, edge refinement, custom backgrounds, and flexible exports.  
-> `TypeScript` &nbsp;·&nbsp; ⭐ 17 &nbsp;·&nbsp; 🕒 Dec 07, 2026
+> `TypeScript` &nbsp;·&nbsp; ⭐ 16 &nbsp;·&nbsp; 🕒 Dec 07, 2026
 <!-- LAST_PROJECT:END -->
 
 ## Tech Stack
