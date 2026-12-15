@@ -13,17 +13,17 @@
 ## 🔧 Currently Working On
 
 <!-- CURRENTLY_WORKING_ON:START -->
-**[vistrel-player](https://github.com/jorgeadev/vistrel-player)**  
-> Fast, private video player for Windows 10 and 11. Built with WinUI 3 and LibVLC: plays almost any format, with local AI subtitles (Whisper) coming soon. No telemetry. GPL-3.0.  
-> `C#` &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; 🕒 Dec 13, 2026
+**[cutout-studio](https://github.com/jorgeadev/cutout-studio)**  
+> Privacy-first, on-device AI background remover for batch images with model selection, edge refinement, custom backgrounds, and flexible exports.  
+> `TypeScript` &nbsp;·&nbsp; ⭐ 16 &nbsp;·&nbsp; 🕒 Dec 14, 2026
 <!-- CURRENTLY_WORKING_ON:END -->
 
 ## 📦 Last Project
 
 <!-- LAST_PROJECT:START -->
-**[movie-api](https://github.com/jorgeadev/movie-api)**  
-> 🎬 A robust, scalable, and fully type-safe backend RESTful API built with Node.js, Express, and MongoDB for efficiently managing movie collections, featuring strict TypeScript typings, an MVC architecture, and an automated testing suite.  
-> `TypeScript` &nbsp;·&nbsp; ⭐ 8 &nbsp;·&nbsp; 🕒 Dec 11, 2026
+**[developer-portfolios](https://github.com/jorgeadev/developer-portfolios)**  
+> Repository to host fork developer portfolios  
+> `SCSS` &nbsp;·&nbsp; ⭐ 8 &nbsp;·&nbsp; 🕒 Dec 14, 2026
 <!-- LAST_PROJECT:END -->
 
 ## Tech Stack
