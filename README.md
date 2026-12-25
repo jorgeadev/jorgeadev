@@ -13,17 +13,17 @@
 ## 🔧 Currently Working On
 
 <!-- CURRENTLY_WORKING_ON:START -->
-**[rust-next-template](https://github.com/jorgeadev/rust-next-template)**  
-> GitHub template for cross-platform desktop apps: a Rust core (Tauri 2) behind a Next.js UI exported as a static site. pnpm, Biome, CI and tag-driven releases preconfigured.  
-> `TypeScript` &nbsp;·&nbsp; ⭐ 2 &nbsp;·&nbsp; 🕒 Dec 23, 2026
+**[electron-next-template](https://github.com/jorgeadev/electron-next-template)**  
+> The ultimate starter kit for cross-platform desktop apps. Combines the native power of Electron with the developer experience of Next.js 16, fully configured with strict security sandboxing, local static exports, and automated dependency patching.  
+> `TypeScript` &nbsp;·&nbsp; ⭐ 9 &nbsp;·&nbsp; 🕒 Dec 24, 2026
 <!-- CURRENTLY_WORKING_ON:END -->
 
 ## 📦 Last Project
 
 <!-- LAST_PROJECT:START -->
-**[free-programming-books](https://github.com/jorgeadev/free-programming-books)**  
-> A curated collection of free programming books, from computing classics to modern languages, computer science, and software engineering. Every title includes a direct reading link.  
-> `Python` &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; 🕒 Dec 22, 2026
+**[rust-next-template](https://github.com/jorgeadev/rust-next-template)**  
+> GitHub template for cross-platform desktop apps: a Rust core (Tauri 2) behind a Next.js UI exported as a static site. pnpm, Biome, CI and tag-driven releases preconfigured.  
+> `TypeScript` &nbsp;·&nbsp; ⭐ 2 &nbsp;·&nbsp; 🕒 Dec 23, 2026
 <!-- LAST_PROJECT:END -->
 
 ## Tech Stack
